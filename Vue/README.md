@@ -106,7 +106,7 @@ if (dropDownBoxRef.value) {
 DevExtreme CSS is imported globally in App.vue:
 
 ```typescript
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 ```
 
 ## Architecture
