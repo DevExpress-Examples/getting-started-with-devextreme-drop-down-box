@@ -1,6 +1,6 @@
 import { useState, useRef, useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DropDownBox from 'devextreme-react/drop-down-box';
 import List from 'devextreme-react/list';
 import type { DropDownBoxTypes } from 'devextreme-react/drop-down-box';
